@@ -1,8 +1,13 @@
-This is a simple Console-Based Game
-SNAKE-WATER-GUN Game
-Your just jave to type a letter 
-S for Snake
-W for Water
-G for Gun 
-And rhe computer guess as well 
-the it should be as per the rules
+<h2><b>This is a simple Console-Based Game</b></h2><br>
+<br>
+<center>SNAKE-WATER-GUN Game</center><br>
+Details Of Game : <br>
+ENTER : <br>
+ S for Snake<br>
+ W for Water<br>
+ G for Gun <br>
+The computer will also guess as you do.<br><br>
+
+Thanks for visiting our Github Portfolio.
+Improved by <b>shivampydev-collab@github.com<b>
+
